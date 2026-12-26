@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#081930"/><stop offset=".4" stop-color="#173253"/><stop offset=".72" stop-color="#4ba0ad"/><stop offset=".86" stop-color="#f3d69e"/>
+    </linearGradient>
+    <linearGradient id="moon" x2="0" y2="1"><stop stop-color="#fff6cf"/><stop offset="1" stop-color="#f2bb78"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffeeba" stop-opacity=".65"/><stop offset="1" stop-color="#fdd58d" stop-opacity="0"/></radialGradient>
+    <path id="spark" d="M0-10Q1-1 6 0Q1 1 0 10Q-1 1-6 0Q-1-1 0-10"/>
+    <g id="spire">
+      <path d="M-12 0v-90l-4-5 4-7h24l4 7-4 5V0zM-19-99Q-4-119 0-161 4-119 19-99Z"/>
+      <path fill="#e5ad6c" d="M-19-99Q-2-128 0-166l2 4-2 8q-6 44-13 55ZM-15-94h30v2h-30Z"/>
+      <path fill="#ffeaa6" d="M-8-81h4v11h-4zm12 0h4v11H4zm-6 30h4v11h-4z"/>
+    </g>
+    <path id="fir" d="M0 0l-7 26 3-1-7 19 5-2-9 21 12-4v10h6V59l12 4-9-21 5 2-7-19 3 1Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v580H0Z"/>
+  <g fill="#ffda9e">
+    <use href="#spark" x="333" y="86"/><use href="#spark" x="51" y="194"/><use href="#spark" x="285" y="210"/>
+    <use href="#spark" x="102" y="245"/><use href="#spark" x="361" y="291"/>
+    <path d="m102 245 87-40-64 32zm-37 58 66-39-40 26zm221-93 99-57-81 50z"/>
+    <circle cx="70" cy="74" r="2"/><circle cx="301" cy="58" r="2"/><circle cx="91" cy="174" r="1.5"/>
+    <circle cx="211" cy="212" r="2"/><circle cx="329" cy="270" r="2.4"/><circle cx="352" cy="185" r="1.7"/>
+    <circle cx="52" cy="327" r="2.6"/><circle cx="238" cy="195" r="1.2"/><circle cx="139" cy="57" r="1.5"/>
+  </g>
+  <circle cx="185" cy="355" r="202" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffda9e" opacity=".76">
+    <circle cx="185" cy="355" r="118"/><circle cx="185" cy="355" r="132" stroke-dasharray="2 7"/>
+    <path d="M185 225v29m-119 32 21 12m197-12 20-12"/>
+  </g>
+  <circle cx="185" cy="355" r="106" fill="url(#moon)"/>
+  <path fill="#ffefc3" opacity=".65" d="M0 329l94-8 47 6 74 2-154 4zm231 16 126-12 43 3v3zm-95 43 90-18 78 6 54-1-103 14z"/>
+  <path fill="#41808b" d="m0 336 71 57 42-13 76 52 128-56 32 16 51-66v254H0Z"/>
+  <path fill="#26516a" d="M0 383q145 87 247 51l153-64v210H0Z"/>
+  <g fill="#11273e">
+    <path d="M58 434v-54h89v-22h21v41h63v33l-41-5-24 18Z"/>
+    <use href="#spire" transform="translate(113 413) scale(.79)"/><use href="#spire" transform="translate(150 417) scale(1.12)"/>
+    <use href="#spire" transform="translate(177 413) scale(.76)"/><use href="#spire" transform="translate(201 419) scale(.54)"/>
+    <use href="#spire" transform="translate(82 419) scale(.53)"/>
+    <path d="M149 247v-32h2v5q14 7 35 4-10 11-35 5v18ZM0 381l69 21 68-5 101 25-18 4-26 20-18 38-13 8-18 41-47 47H0Z"/>
+  </g>
+  <path fill="#ffcc78" d="M126 401v-12a4 4 0 0 1 8 0v12Zm60 7v-14h5v14zm-94-18h4v8h-4zm65-33h4v15h-4Z"/>
+  <path fill="#7cc1bf" d="M96 409q52-13 100 11l-9 33-7 6-7 52-6-44-8 32-5 27-2-23-9 30q8-48 32-105-30-20-79-19Z"/>
+  <path fill="#ffe6a1" d="m171 429-20 76 26-69zm16-4-11 42 9-24Z"/>
+  <!-- 山崖上的旅者 -->
+  <g fill="#091a2b">
+    <path d="M0 487q115 84 231 12l28-28 66-14 75-48v171H0Z"/>
+    <use href="#fir" transform="translate(384 339) scale(1.5 1.9)"/><use href="#fir" x="355" y="387"/>
+    <use href="#fir" transform="translate(39 410) scale(1.7)"/><use href="#fir" transform="translate(75 458) scale(1.3)"/>
+    <path d="m284 473 1-26-4-6 1-15-9 3-6-7 9-7 5-10 1-10 8 9q19 1 13 17l-4 10c10 6 18-4 29 3 8 6 6 21 23 18-8 11-17 1-21-7l-4 7 5 12-6 1-8-14-5 16h-5l1-18-13 1 4 20-5 1-5-18v19Z"/>
+  </g>
+  <path fill="#f6d69c" d="M267 422l10-7 3-12 2-6 1 9-5 12Zm-8 49 64-15-23 8Z"/>
+</svg>

@@ -1,11 +1,4 @@
-import crypto from 'crypto'
 import { Page } from 'puppeteer-core'
-
-export const fontStack = '"Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif'
-export const fontSerif = '"Noto Serif SC", "Source Han Serif SC", "SimSun", serif'
-export const fontBrand = '"JetBrains Mono", "Consolas", "Monaco", monospace'
-export const fontImport = '@import url("https://fonts.loli.net/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap");'
-
 
 export const stripHtml = (html: string | null | undefined) => {
     if (!html) return ''
@@ -36,9 +29,8 @@ export const summarizeHtml = (html: string | null | undefined, maxLen: number = 
     // h1-h6 → 转为加粗段落
     s = s.replace(/<h[1-6][^>]*>([\s\S]*?)<\/h[1-6]>/gi, '<p><strong>$1</strong></p>')
     // 保留这些标签但清除属性: p, br, b, strong, i, em, blockquote
-    s = s.replace(/<(p|br|b|strong|i|em|blockquote)(\s[^>]*)?>/gi, '<$1>')
-    // 移除不需要保留的标签（span, font, a, table, ul, ol, li 等）
-    s = s.replace(/<\/?(span|font|o:p|a|table|thead|tbody|tr|th|td|ul|ol|li|pre|code|s|del|strike|u|sup|sub|hr)[^>]*>/gi, '')
+    s = s.replace(/<(p|br|b|strong|i|em|blockquote)\b[^>]*>/gi, '<$1>')
+    s = s.replace(/<(?!\/?(?:p|br|b|strong|i|em|blockquote)>)[^>]+>/gi, '')
     // 清理
     s = s.replace(/&nbsp;/gi, ' ')
     // 移除空段落
@@ -91,19 +83,6 @@ export const extractImage = (html: string | null | undefined) => {
     if (!html) return null
     const match = html.match(/<img[^>]+src\s*=\s*["']([^"']+)["']/i)
     return match ? match[1] : null
-}
-
-export const generateGradient = (str: string) => {
-    let hash = 0;
-    for (let i = 0; i < (str || 'default').length; i++) {
-        hash = str.charCodeAt(i) + ((hash << 5) - hash);
-    }
-    const h1 = Math.abs(hash) % 360;
-    const h2 = (h1 + 45) % 360;
-    const s = 50 + (Math.abs(hash) % 20);
-    const l1 = 60 + (Math.abs(hash >> 2) % 15);
-    const l2 = 70 + (Math.abs(hash >> 3) % 15);
-    return `linear-gradient(135deg, hsl(${h1}, ${s}%, ${l1}%) 0%, hsl(${h2}, ${s}%, ${l2}%) 100%)`;
 }
 
 export const cleanContent = (html: string) => {

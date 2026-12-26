@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#c7ddd2"/><stop offset=".37" stop-color="#f6e8c2"/><stop offset=".69" stop-color="#f6c181"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#cf4e3e"/><stop offset="1" stop-color="#ffac56"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#499990"/><stop offset=".4" stop-color="#176572"/><stop offset="1" stop-color="#122b45"/></linearGradient>
+    <path id="gull" d="M-31-9Q-10-13 0 0q9-11 26-11Q11-8 0 7-7-5-31-9"/>
+    <path id="foam" d="M0 0q33-12 57-3L89 3 51 0 37-2Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v580H0Z"/>
+  <circle cx="266" cy="304" r="88" fill="url(#sun)"/>
+  <path fill="none" stroke="#bd7346" stroke-width="1.5" d="M167 302a99 99 0 0 1 198 0"/>
+  <path fill="#fff4d6" d="M0 272q30-14 58-10 21-23 43-9 6-24 54-13l60 23 69 6Zm400-35-43 5-31 11 74-2zM84 295l110-10 43 6-47 1 133 5Zm316 14-35 1-44 11-38 3 117-3z"/>
+  <g fill="#12404d">
+    <use href="#gull" transform="translate(86 218) rotate(-14) scale(.85)"/><use href="#gull" transform="translate(136 203) rotate(9) scale(.55)"/>
+    <use href="#gull" transform="translate(65 251) rotate(-8) scale(.46)"/><use href="#gull" transform="translate(303 264) rotate(12) scale(.75)"/>
+  </g>
+  <path fill="#ce8260" d="m0 301 61 15 23 24 36-5 64 34 117-14 38-30 61-11v102H0Z"/>
+  <path fill="#5a7472" d="M0 317l47 28 22-2 46 32 65 18H0Zm400 0-30 21-13 26-24 4-38 21h105Z"/>
+  <path fill="url(#sea)" d="M0 385h400v195H0Z"/>
+  <path fill="#ffc685" d="m208 391 115-1-20 5zm-28 12 114 1-70 3zm33 19 114-6-36 8zm24 12 29-3 36 4zm-63 19 112-6-22 6zm83-42 102-2-41 3z"/>
+  <!-- 双桅帆船 -->
+  <g stroke="#183647" stroke-width="4" fill="#122e3f">
+    <path d="M183 407V221m56 188V280M96 399l111 11 87-14-19 25-141 4Z"/>
+    <path d="m95 399 88-162 35 156 21-100 58 109m-154 2 41-161 79 171" fill="none" stroke-width="1.5"/>
+  </g>
+  <path fill="#b94736" d="M184 220q28 8 51-4l-12 19-39-1ZM240 279l37-2-36 12Z"/>
+  <path fill="#fff7d9" d="M177 250q-80 81-63 135l65-2zm13 6q44 88 39 128l-40-4zm56 45q44 52 41 82l-42-2Z"/>
+  <path fill="#d6ae78" d="M177 250q-30 48-15 130l16 1zm14 8 20 115-20 7zm56 49 13 66-14 8Z"/>
+  <path fill="none" stroke="#b16c45" stroke-width="2" d="M121 331l57-2m14 3 31 4m-98-20 52-3"/>
+  <path fill="#ffc785" d="m123 407 115 5 45-8-2 4-44 9-108-5Z"/>
+  <path fill="#144558" d="M0 390q35-3 77 27c96 58 179-22 323 12v151H0Z"/>
+  <path fill="#5aabad" d="M0 417q43-16 80 5c118 45 197-42 320 7-131-32-160 28-275 15Q33 413 0 417Z"/>
+  <path fill="#0a334a" d="M0 463q60 33 138 24c95-5 154-20 210-55q34-26 52-19v167H0Z"/>
+  <g fill="#ebdeb0">
+    <use href="#foam" x="23" y="457"/><use href="#foam" x="140" y="430"/><use href="#foam" x="277" y="428"/>
+    <use href="#foam" x="173" y="488"/><use href="#foam" x="115" y="518"/>
+  </g>
+  <path fill="#092639" d="M0 432l28 23 22 4 18 33 15 4 24 36 57 48H0Zm400 15-40 23-39 46-90 64h169Z"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#211c40"/><stop offset=".34" stop-color="#4b4b82"/>
+      <stop offset=".57" stop-color="#ca7383"/><stop offset=".69" stop-color="#ffbc85"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1">
+      <stop stop-color="#ffe6c9"/><stop offset=".42" stop-color="#c7b9d9"/><stop offset="1" stop-color="#857fb1"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fff2b2"/><stop offset=".25" stop-color="#f49c52" stop-opacity=".67"/>
+      <stop offset="1" stop-color="#ff7533" stop-opacity="0"/>
+    </radialGradient>
+    <path id="fir" d="M0 0q-7 28-18 38l9-3q-10 23-22 32l12-3Q-30 90-43 97l18-3q-9 23-28 39l48-8v15H5v-15l48 8Q34 117 25 94l18 3Q30 90 19 64l12 3Q19 58 9 35l9 3Q7 28 0 0Z"/>
+    <g id="pine">
+      <use href="#fir" fill="#242744"/>
+      <path fill="#bab8da" d="M0 0q-7 28-18 38L0 29l16 7ZM-9 36q-7 19-21 30l23-8-5 9 20-15 18 11-19-22-16 10 5-13zm-7 28-24 31 24-8-6 11 22-18 21 8-17-16-18 6zm-9 31-25 35 21-9-3 7 30-20 28 13-24-26-21 14 8-13Z"/>
+    </g>
+    <pattern id="flakes" width="131" height="139" patternUnits="userSpaceOnUse" fill="#fff8ea">
+      <circle cx="27" cy="78" r="2.4"/><circle cx="84" cy="30" r="1.2"/><circle cx="9" cy="117" r="1"/>
+      <circle cx="31" cy="22" r="1.6"/><circle cx="112" cy="102" r="1.9"/><circle cx="75" cy="90" r="1"/>
+      <circle cx="107" cy="66" r="1"/><circle cx="67" cy="119" r="1.7"/><circle cx="61" cy="49" r="1"/>
+    </pattern>
+    <g id="window">
+      <circle r="35" fill="url(#light)"/><rect x="-11" y="-16" width="22" height="31" rx="2" fill="#ffdf80"/>
+      <path stroke="#9c4934" stroke-width="2" d="M0-16v31M-11-4h22"/><path d="M-15 15h30" stroke="#fff0de" stroke-width="4"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v580H0Z"/>
+  <path fill="#f0a29c" opacity=".48" d="M0 282h104l34 6 52 2H0zm262-24 47-5 12-4 79-2v5zm47 28 91-10v11zM0 313l105 4 31 3H0Z"/>
+  <path fill="#8c6486" d="M0 277l16-8 63 46 30-5 74 46 103 14 114-78v288H0Z"/>
+  <path fill="#ffdbc6" d="M0 277l16-8 63 46-42-20-8 3-12-13-10 4Zm79 38 30-5 41 26-39-15-5 5Z"/>
+  <g fill="#4a426c">
+    <use href="#fir" transform="translate(49 247) scale(.8 1.35)"/><use href="#fir" transform="translate(95 309) scale(.68 .92)"/>
+    <use href="#fir" transform="translate(309 289) scale(.87 1.23)"/><use href="#fir" transform="translate(357 242) scale(1 1.56)"/>
+  </g>
+  <path fill="url(#snow)" d="M0 395q100-6 157 32 146-52 243-23v176H0Z"/>
+  <!-- 炉烟、红瓦与斜照在雪地上的暖光 -->
+  <path fill="#ffebdb" opacity=".52" d="M245 321q23-19-10-29c-42-11-50-28-26-43q-5 16 21 18c51 5 62 24 22 52Z"/>
+  <path fill="#ffeadf" opacity=".6" d="M245 306c11-21-46-15-61-43 8 50 70 26 61 43"/>
+  <path fill="#572836" d="M236 354v-47h26v48ZM109 370h200v75H109Z"/>
+  <path fill="#ffecdc" d="M231 311v-9q16-6 36 0v9Z"/>
+  <path fill="#aa4239" d="m102 383 58-63 59 63v62H102Z"/>
+  <path fill="#772f38" d="m160 309 109 16 59 60H216Z"/>
+  <path fill="#fbe7da" d="m86 383 64-76q6-8 20-6l100 16q10 2 17 11l44 49-27-4-44 2-41-4-59-50-62 69Z"/>
+  <path d="m89 392 70-77 67 73M225 380h100" fill="none" stroke="#482637" stroke-width="9"/>
+  <use href="#window" x="124" y="413"/><use href="#window" x="196" y="413"/>
+  <use href="#window" x="250" y="413"/><use href="#window" x="288" y="413"/>
+  <use href="#window" transform="translate(159 365) scale(.77)"/>
+  <path fill="#492135" d="M145 446v-52q15-10 30 0v52Z"/><path fill="#ffd883" d="M150 414v-17h20v17Z"/>
+  <ellipse cx="180" cy="453" rx="120" ry="41" fill="url(#light)"/>
+  <path fill="#ffe5b0" d="M153 443q75 20 30 39c-68 33-18 53 27 98h121c-194-87-73-77-83-106q-9-20-76-31Z"/>
+  <path fill="#fff3ec" d="M0 439q98 14 157 41-65-15-157 1Zm400 2q-67-9-132 21 91-15 132 0Z"/>
+  <use href="#pine" transform="translate(13 223) scale(1.38 1.96)"/><use href="#pine" transform="translate(69 340) scale(.76 1.12)"/>
+  <use href="#pine" transform="translate(361 286) scale(1.1 1.42)"/><use href="#pine" transform="translate(399 227) scale(1 2)"/>
+  <path fill="#383457" d="M0 456q104 38 136 124H0Zm400 20q-83 30-126 104h126Z"/>
+  <path fill="#7d75ad" d="M0 456q104 38 136 124c-37-61-95-75-136-72Zm400 20q-83 30-126 104 74-68 126-60Z"/>
+  <path d="M0 0h400v580H0z" fill="url(#flakes)" opacity=".68"/>
+</svg>
