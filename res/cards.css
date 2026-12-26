@@ -249,7 +249,7 @@ footer.stats { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--
     inset: 0 0 auto;
     padding: 25px 32px 0;
     isolation: isolate;
-    text-shadow: 0 1px 6px #07142377;
+    text-shadow: 0 1px 6px #07142366;
 }
 .overlay .masthead::before, .overlay .panel::before {
     content: "";
@@ -261,7 +261,8 @@ footer.stats { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--
 .overlay .masthead::before {
     top: 0;
     height: 150px;
-    background: linear-gradient(rgb(var(--night) / 82%), rgb(var(--night) / 62%) 37%, transparent);
+    background: linear-gradient(rgb(var(--night) / 76%), rgb(var(--night) / 59%) 37%,
+        rgb(var(--night) / 13%) 77%, transparent);
 }
 .overlay .brand { font-size: 25px; }
 .overlay .brand img { width: 38px; height: 38px; }
@@ -280,10 +281,12 @@ footer.stats { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--
 .overlay .panel::before {
     top: calc(-1 * var(--fade));
     bottom: 0;
-    background: linear-gradient(transparent, rgb(var(--night) / 17%) calc(var(--fade) * .35),
-        rgb(var(--night) / 76%) var(--fade), rgb(var(--night)) calc(var(--fade) + var(--overlap)));
+    background: linear-gradient(transparent, rgb(var(--night) / 12%) calc(var(--fade) * .35),
+        rgb(var(--night) / 41%) calc(var(--fade) * .7), rgb(var(--night) / 69%) var(--fade),
+        rgb(var(--night) / 91%) calc(var(--fade) + var(--overlap) * .6),
+        rgb(var(--night)) calc(var(--fade) + var(--overlap)));
 }
-.overlay .title { font-size: 38px; letter-spacing: .02em; text-shadow: 0 2px 10px #06132355; }
+.overlay .title { font-size: 38px; letter-spacing: .02em; text-shadow: 0 2px 10px #06132347; }
 .overlay .chapter { font-size: 18px; }
 .overlay .byline { font-size: 17px; }
 .overlay .byline img { width: 30px; height: 30px; border: 1px solid #fff9; }
